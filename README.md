@@ -255,5 +255,5 @@ cheirap/
 9. Export the debate as PDF, TXT, or Markdown.
 ## Credits
 **Project:** CHEIRAP — Multi-Agent AI Debate Arena
-**Co-authored by:** Heera ([@heeraOp](https://github.com/heeraOp))
+
 CHEIRAP is presented as a collaborative engineering project combining backend orchestration, evidence research, frontend interaction, and transparent AI evaluation.
