@@ -16,12 +16,13 @@ node_modules/
 dist/
 build/
 
-# IDE
+
+
 .idea/
 .DS_Store
 
-# Logs
+
 *.log
 
-# Local databases
+
 *.sqlite3
